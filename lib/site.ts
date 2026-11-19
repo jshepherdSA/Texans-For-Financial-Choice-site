@@ -67,8 +67,16 @@ export type FactSheet = {
 export const illinoisCaseStudySummary =
   'After Illinois imposed a 36% rate cap, loans to higher-risk borrowers fell by about 45% and 56% of former borrowers surveyed could no longer borrow, leaving many to pay bills late or turn to costlier options.';
 
-/** The 13 fact sheets. Titles verbatim from the Resources page. */
+/** The fact sheets, newest first. Titles of the 13 legacy sheets are verbatim
+    from the old Resources page. */
 export const factSheets: FactSheet[] = [
+  // Added 2026-11-19. Hosted on this site rather than the WordPress uploads
+  // directory, so the PDF and its cover render both live in public/factsheets.
+  {
+    title: 'Technology and Innovation: Expanding Consumer Borrowing Choices',
+    file: '/factsheets/TFC-Consumer-Borrowing-Choices.pdf',
+    cover: '/factsheets/TFC-Consumer-Borrowing-Choices.jpg',
+  },
   {
     title: 'Fewest Complaints Filed With The CFPB',
     file: `${PDF_BASE}/TFC-CFPB-Complaint-Rates-2023.pdf`,

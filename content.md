@@ -181,7 +181,9 @@ six supervision powers.
 The document supplies only a placeholder: *"Downloadable One Pagers/Fact Sheets
 Page."* Per client instruction the page carries the **13 existing fact sheets**
 (titles and PDFs from the legacy site) **plus the Illinois Case Study**
-one-pager named in this document.
+one-pager named in this document. **Technology and Innovation: Expanding
+Consumer Borrowing Choices** was added first in the grid on 2026-11-19; its PDF
+and cover render are hosted in `public/factsheets/`.
 
 > The Illinois one-pager is hosted on Canva, so it has no cover render and falls
 > back to a document glyph in the grid.
