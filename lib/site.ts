@@ -50,8 +50,9 @@ export const socialLinks = [
   },
 ] as const;
 
-const PDF_BASE =
-  'https://texansforfinancialchoice.com/wp-content/uploads/2024/07';
+/** All PDFs are served from this site. The legacy WordPress uploads directory
+    went away when the domain moved, so its URLs now return 403. */
+const PDF_BASE = '/factsheets';
 
 export type FactSheet = {
   title: string;
@@ -147,11 +148,12 @@ export const factSheets: FactSheet[] = [
     file: `${PDF_BASE}/TFC-Fact-Sheet.pdf`,
     cover: '/factsheets/TFC-Fact-Sheet.jpg',
   },
-  // Named in the 2026-08-11 content document. Hosted on Canva rather than the
-  // WordPress uploads directory, so there is no cover render for it.
+  // Named in the 2026-08-11 content document. Exported to PDF from the Canva
+  // design (https://canva.link/wsww1wai29mn9sr); re-export if the design changes.
   {
     title: 'Illinois Case Study',
-    file: 'https://canva.link/wsww1wai29mn9sr',
+    file: `${PDF_BASE}/TFC-Illinois-Case-Study.pdf`,
+    cover: '/factsheets/TFC-Illinois-Case-Study.jpg',
     summary: illinoisCaseStudySummary,
   },
 ];

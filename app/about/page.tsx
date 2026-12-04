@@ -20,32 +20,33 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-const UPLOADS = 'https://texansforfinancialchoice.com/wp-content/uploads';
+/** Archived copies of the legacy WordPress uploads, now served from this site. */
+const UPLOADS = '/factsheets/legacy';
 
 const sections = [
   {
     id: 'price-controls',
     title: 'Government Price Controls Are Disastrous For Texas',
     body: 'Government mandated interest rate caps on borrowings have unintended consequences that are disastrous for millions of Texans who need access to credit.',
-    pdf: `${UPLOADS}/2022/08/Unintended-Consequences-of-Interest-Rate-Caps-in-Texas-compressed.pdf`,
+    pdf: `${UPLOADS}/Unintended-Consequences-of-Interest-Rate-Caps-in-Texas-compressed.pdf`,
   },
   {
     id: 'access-to-credit',
     title: 'Texans Deserve Access To Credit In An Emergency',
     body: "According to the FDIC, 34 percent of Texans are underbanked meaning they don't have access to traditional credit services. Worse, according to an FDIC survey, 40 percent of Americans wouldn't be able to handle a $400 financial emergency such as unexpected medical bills, car repairs, etc. Texans have the right to make their own financial choices based on what is right for them and their family.",
-    pdf: `${UPLOADS}/2022/07/Overwhelming-Credit-Demand-In-Texas-FINAL-compressed.pdf`,
+    pdf: `${UPLOADS}/Overwhelming-Credit-Demand-In-Texas-FINAL-compressed.pdf`,
   },
   {
     id: 'borrower-satisfaction',
     title: 'Borrowers Are Overwhelmingly Satisfied',
     body: 'A vast majority of CAB borrowers carefully weigh the risks and benefits of financial products before making a decision. Borrowers overwhelmingly value the financial products and are satisfied with services.',
-    pdf: `${UPLOADS}/2022/07/Borrowers-Value-Services-FINAL-compressed-1.pdf`,
+    pdf: `${UPLOADS}/Borrowers-Value-Services-FINAL-compressed-1.pdf`,
   },
   {
     id: 'regulation',
     title: 'Texas Credit Access Businesses Are Heavily Regulated',
     body: 'Texas Credit Access Businesses (CABs) are heavily regulated by more than 26 Federal and State Laws. The 2019 Texas Sunset Commission reviewed and reapproved the consumer credit chapters in the finance code. The recommendations were signed into law by Governor Abbott in 2019.',
-    pdf: `${UPLOADS}/2022/07/TFC-Heavy-Regulation-v2-compressed.pdf`,
+    pdf: `${UPLOADS}/TFC-Heavy-Regulation-v2-compressed.pdf`,
   },
 ];
 

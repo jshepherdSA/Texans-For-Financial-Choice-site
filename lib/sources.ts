@@ -119,7 +119,7 @@ export const sources = {
   },
   illinoisOnePager: {
     label: 'Illinois Case Study one-pager',
-    href: 'https://canva.link/wsww1wai29mn9sr',
+    href: '/factsheets/TFC-Illinois-Case-Study.pdf',
   },
   ncuaPals: {
     label: 'NCUA guidance',

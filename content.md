@@ -185,8 +185,13 @@ one-pager named in this document. **Technology and Innovation: Expanding
 Consumer Borrowing Choices** was added first in the grid on 2026-11-19; its PDF
 and cover render are hosted in `public/factsheets/`.
 
-> The Illinois one-pager is hosted on Canva, so it has no cover render and falls
-> back to a document glyph in the grid.
+> **Every PDF is hosted on this site** in `public/factsheets/`. The 13 legacy
+> sheets used to link to the old WordPress uploads directory, which stopped
+> serving (403) once the domain moved to the new site; they were restored from
+> the Wayback Machine's archived copies on 2026-12-04. The Illinois one-pager is
+> a PDF export of its Canva design (https://canva.link/wsww1wai29mn9sr), so it
+> must be re-exported if the design changes. The hidden `/about` page's four
+> PDFs were restored the same way into `public/factsheets/legacy/`.
 
 ---
 
